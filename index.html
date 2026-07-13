@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Karthi</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: Arial, sans-serif;
+    }
+    /* Header Section */
+    .header {
+        width: 100%;
+        background-color: #c3b900;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .header nav a {
+        margin: 0 15px;
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+    }
+    .header nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* Main Content */
+    .main {
+        display: flex;
+        height: 85vh;
+    }
+    .left {
+        width: 50%;
+        background: #9bb4c0;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+    .left h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+    .left h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    .left button {
+        background-color: #c3b900;
+        border: none;
+        padding: 10px 20px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-bottom: 20px;
+        transition: 0.3s;
+    }
+    .left button:hover {
+        background-color: #a59700;
+        color: white;
+    }
+    .social-icons {
+        margin-top: 10px;
+    }
+    .social-icons a {
+        margin: 0 10px;
+        font-size: 24px;
+        color: white;
+        text-decoration: none;
+    }
+    .social-icons a:hover {
+        color: #333;
+    }
+
+    /* Right Panel */
+    .right {
+        width: 50%;
+        background: #f8e20e;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+    .skills-icons img {
+        width: 50px;
+        margin: 0 10px;
+    }
+    .hidden-content {
+        display: none;
+        margin-top: 20px;
+        text-align: left;
+        color: #333;
+    }
+
+    /* Footer */
+    .footer {
+        background-color: #c3b900;
+        text-align: center;
+        padding: 10px;
+        font-size: 18px;
+        color: black;
+    }
+</style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div>Bharani</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Education</a>
+            <a href="#">Skills</a>
+            <a href="#">Experience</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <!-- Left Section -->
+        <div class="left">
+            <h1 id="title1">Junior Developer</h1>
+            <h2 id="title2">Intern in NoviTech</h2>
+            <h2 id="title3">BE Graduate (EEE)</h2>
+            <button id="aboutBtn">About</button>
+            <div class="social-icons">
+                <a href="#"><i>LinkedIn</i></a>
+                <a href="#"><i>Instagram</i></a>
+                <a href="#"><i>Facebook</i></a>
+                <a href="#"><i>Twitter</i></a>
+            </div>
+        </div>
+
+        <!-- Right Section -->
+        <div class="right">
+            <h1>Pursuing as MERN Intern</h1>
+            <div class="skills-icons">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript">
+                <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" alt="React">
+                <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" alt="Node.js">
+                <img src="https://cdn-icons-png.flaticon.com/512/919/919842.png" alt="MongoDB">
+            </div>
+            <div class="hidden-content" id="hiddenSection">
+                <h2>About Me</h2>
+                <p>I am an enthusiastic software developer passionate about MERN stack development and building scalable web apps.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        bharanichandru@gmail.com
+    </div>
+
+<script>
+    const aboutBtn = document.getElementById("aboutBtn");
+    const hiddenSection = document.getElementById("hiddenSection");
+    const title1 = document.getElementById("title1");
+    const title2 = document.getElementById("title2");
+    const title3 = document.getElementById("title3");
+
+    aboutBtn.addEventListener("click", () => {
+        if(hiddenSection.style.display === "none" || hiddenSection.style.display === ""){
+            hiddenSection.style.display = "block";
+            title1.textContent = "Passionate Learner";
+            title2.textContent = "MERN Stack Enthusiast";
+            title3.textContent = "Focused on Web Apps";
+            aboutBtn.textContent = "Back";
+        } else {
+            hiddenSection.style.display = "none";
+            title1.textContent = "Junior Developer";
+            title2.textContent = "Intern in NoviTech";
+            title3.textContent = "BE Graduate (EEE)";
+            aboutBtn.textContent = "About";
+        }
+    });
+</script>
+</body>
+</html>
